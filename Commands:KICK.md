@@ -1,6 +1,6 @@
 ## KICK
 
-Command: `KICK`
+Command: `KICK`<br>
 Parameters: `<channel> <user> [<comment>]`
 
 The KICK command can be  used  to  forcibly  remove  a  user  from  a channel.
