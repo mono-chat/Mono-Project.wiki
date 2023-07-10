@@ -8,9 +8,9 @@ There have been many attempts to re-create the MSN Chat Network, which includes 
 
 # Similar projects
 
-| Name          | Programming Language            |
-| ------------- | ------------------------------- |
-| [[IRCwx]]     | Unknown (Typescript?)           |
-| [[OfficeIRC]] | VB.net                          |
-| [[PaperIRC]]  | [mSL](mIRC Scripting Language)  |
-| [[pyRCX]]     | Python                          |
+| Name          | Programming Language    |
+| ------------- | ----------------------- |
+| [[IRCwx]]     | Unknown (Typescript?)   |
+| [[OfficeIRC]] | VB.net                  |
+| [[PaperIRC]]  | mIRC Scripting Language |
+| [[pyRCX]]     | Python                  |
