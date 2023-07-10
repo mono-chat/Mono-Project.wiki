@@ -10,8 +10,8 @@ Only a channel operator may kick another user out of a channel.
 Each server that receives a KICK message checks that it is valid (ie the sender is actually a channel operator) before removing the victim from the channel.
 
 ## Numeric Replies:
-* [[ERR_NEEDMOREPARAMS|NUMERICS:ERR_NEEDMOREPARAMS]]
-* [[ERR_NOSUCHCHANNEL|NUMERICS:ERR_NOSUCHCHANNEL]]
-* [[ERR_BADCHANMASK|NUMERICS:ERR_BADCHANMASK]]
-* [[ERR_CHANOPRIVSNEEDED|NUMERICS:ERR_CHANOPRIVSNEEDED]]
-* [[ERR_NOTONCHANNEL|NUMERICS:ERR_NOTONCHANNEL]]
+* [[ERR_NEEDMOREPARAMS|Numerics#ERR_NEEDMOREPARAMS]]
+* [[ERR_NOSUCHCHANNEL|Numerics#ERR_NOSUCHCHANNEL]]
+* [[ERR_BADCHANMASK|Numerics#ERR_BADCHANMASK]]
+* [[ERR_CHANOPRIVSNEEDED|Numerics#ERR_CHANOPRIVSNEEDED]]
+* [[ERR_NOTONCHANNEL|Numerics#ERR_NOTONCHANNEL]]
