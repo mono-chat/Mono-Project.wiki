@@ -8,7 +8,7 @@ There have been many attempts to re-create the MSN Chat Network, which includes 
 
 # Similar projects
 
-| Syntax        | Description                     |
+| Name          | Programming Language            |
 | ------------- | ------------------------------- |
 | [[IRCwx]]     | Unknown (Typescript?)           |
 | [[OfficeIRC]] | VB.net                          |
