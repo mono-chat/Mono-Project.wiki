@@ -10,3 +10,5 @@ There have been many attempts to re-create the MSN Chat Network, which includes 
 
 * [[pyRCX]]
 * [[OfficeIRC]]
+* [[PaperIRC]]
+* [[IRCwx]]
