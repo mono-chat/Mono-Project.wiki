@@ -12,5 +12,5 @@ There have been many attempts to re-create the MSN Chat Network, which includes 
 | ------------- | ------------------------------- |
 | [[IRCwx]]     | Unknown (Typescript?)           |
 | [[OfficeIRC]] | VB.net                          |
-| [[PaperIRC]]  | [[mSL|mIRC Scripting Language]] |
+| [[PaperIRC]]  | [mSL](mIRC Scripting Language)  |
 | [[pyRCX]]     | Python                          |
