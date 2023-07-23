@@ -8,7 +8,7 @@ There have been many attempts to re-create the MSN Chat Network, which includes 
 
 ## About MSNLD
 
-The MSNLD team is a group of volunteers who are actively developing multiple projects which work together to re-create the experience that could once be achieved by visiting https://chat.msn.com/, or visiting the Chat Room section of MSN Messenger.
+The Mono Chat project is a group of volunteers who are actively developing multiple projects which work together to re-create the experience that could once be achieved by visiting https://chat.msn.com/, or by visiting the Chat Room section of MSN Messenger.
 
 # Similar projects
 
